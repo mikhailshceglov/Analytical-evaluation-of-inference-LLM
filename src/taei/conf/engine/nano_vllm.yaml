@@ -1,0 +1,9 @@
+backend: nano_vllm
+model: ${model.path}
+
+tensor_parallel_size: 2
+gpu_memory_utilization: 0.90
+max_model_len: 4096
+max_num_batched_tokens: 4096
+max_num_seqs: 4
+enforce_eager: false
